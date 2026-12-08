@@ -1,0 +1,6 @@
+# Packages needed to run workshop_student.ipynb
+pandas
+matplotlib
+seaborn
+statsmodels
+ipykernel
